@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+Untitled.ipynb
+*.zip
+*.db
+*.pbix
+dataset/data/~$*
+
+dataset/data/
+~$*
+
+dataset/InsightIQ_Week1_Data_Analysis.ipynb

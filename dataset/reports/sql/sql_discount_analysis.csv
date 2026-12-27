@@ -1,0 +1,6 @@
+﻿Discount_Group,Total_Records,Total_Sales,Total_Profit,Average_Discount_Pct,Loss_Making_Records,Profit_Margin_Pct,Loss_Rate_Pct
+No Discount,4798,1087908.47,320987.6,0.0,0,29.51,0.0
+Low Discount,94,54369.35,9029.18,10.0,4,16.61,4.26
+Moderate Discount,3709,792152.89,91756.3,19.93,519,11.58,13.99
+High Discount,460,234137.9,-35817.47,34.6,415,-15.3,90.22
+Very High Discount,933,128632.25,-99558.59,70.03,933,-77.4,100.0

@@ -1,0 +1,17 @@
+Validation_Check,Status
+Record Count Preserved,PASS
+Expected Column Count,PASS
+No Missing Values,PASS
+No Exact Duplicate Rows,PASS
+Unique Row IDs,PASS
+Valid Sales,PASS
+Valid Quantity,PASS
+Valid Discount Range,PASS
+Valid Shipping Duration,PASS
+Revenue Preserved,PASS
+Profit Preserved,PASS
+Quantity Preserved,PASS
+Order Count Preserved,PASS
+Customer Count Preserved,PASS
+Potential Duplicates Flagged,PASS
+Profit Status Consistent,PASS
