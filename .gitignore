@@ -1,16 +1,26 @@
+# Python and Jupyter
 .ipynb_checkpoints/
 __pycache__/
 .venv/
 venv/
+Untitled.ipynb
+
+# Private configuration
 .env
 .streamlit/secrets.toml
-Untitled.ipynb
-*.zip
+
+# Local datasets and databases
+dataset/data/
+dataset/database/
 *.db
 *.pbix
-dataset/data/~$*
 
-dataset/data/
-~$*
-
+# Original private notebook
 dataset/InsightIQ_Week1_Data_Analysis.ipynb
+
+# Duplicate application folder
+/InsightIQ_Streamlit/
+
+# Archives and temporary files
+*.zip
+~$*
